@@ -1,11 +1,11 @@
 base58==2.1.1
-bip-utils==2.12.2
 bip32utils==0.3.post4
 bit==0.8.0
 bitcoinlib==0.7.5
 certifi==2025.8.3
 cffi==2.0.0
 charset-normalizer==3.4.3
+coincurve==21.0.0
 cryptography==46.0.1
 ecdsa==0.19.2
 embit==0.8.0
@@ -16,7 +16,7 @@ mnemonic==0.21
 numpy==1.26.4
 pycparser==2.23
 pycryptodome==3.23.0
-requests==2.32.5
+requests==2.33.0
 six==1.17.0
 sqlalchemy==2.0.43
 typing-extensions==4.15.0
