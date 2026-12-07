@@ -1,11 +1,11 @@
 base58==2.1.1
-bip-utils==2.12.2
 bip32utils==0.3.post4
 bit==0.8.0
 bitcoinlib==0.7.5
-certifi==2025.8.3
+certifi==2026.10.18
 cffi==2.0.0
 charset-normalizer==3.4.3
+coincurve==21.0.0
 cryptography==46.0.1
 ecdsa==0.19.2
 embit==0.8.0
