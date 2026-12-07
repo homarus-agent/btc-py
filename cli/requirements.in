@@ -1,0 +1,7 @@
+base58
+bip32utils
+bit
+bitcoinlib
+cryptography
+embit
+mnemonic
