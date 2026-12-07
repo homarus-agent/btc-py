@@ -1,0 +1,26 @@
+{
+  "mnemonic_phrase": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+  "passphrase": "",
+  "seed_hex": "5eb00bbddcf069084889a8ab9155568165f5c453ccb85e70811aaed6f6da5fc19a5ac40b389cd370d086206dec8aa6c43daea6690f20ad3d8d48b2d2ce9e38e4",
+  "address_type": "BIP49 change chain index",
+  "account_extended_public_key": "xpub6DxfeSkRDs93BgG8JueX2Vv1R5uctsBb7WS131M8Lx9bEGYLxpkyU4LgmjqSCSuboDB5pkij5ji3wwi5x8eQHX9sPMy1LSPHjjqkhNFnUdY",
+  "account_extended_private_key": "xprv9zyKEwDXPVajyCBfCt7WfMyGs458VQTjkHWQEcwWncccMUDCRHSivG2CvSY1xnruJ5JpkB6zjjcGKi2wMo3j3CsW4pdWQd4aJtPBAoDff2m",
+  "addresses": [
+    {
+      "index": 0,
+      "derivation_path": "m/49'/0'/0'/1/0",
+      "address": "34K56kSjgUCUSD8GTtuF7c9Zzwokbs6uZ7",
+      "public_key": "02b4019c64bb1347bd729a6afa11348bd80be4ebc314df03f654f786bfe2b4a728",
+      "private_key": "c51d7f978812260fd5cf2271dbb9c5ba955eb3c956e5d68a3c5cfd4489f442ee",
+      "wif": "L3pspue7Ag5bBvfo4EHBASUQfhBAfh4WWU9XwGf6mBXy5GNY2UnS"
+    },
+    {
+      "index": 1,
+      "derivation_path": "m/49'/0'/0'/1/1",
+      "address": "3516F2wmK51jVRrggEJsTUBNWMSLLjzvJ2",
+      "public_key": "02fc279564cb56cfe4a9ff2473727476ad6ad5f6b4c5bb012ffbf4a4fbb0f713c2",
+      "private_key": "e797c8adfb33101943f570e4e6fb0dcedbe1cf80e9e0695daa3e2d8c6c31020c",
+      "wif": "L4ytzXRVMru6Xgd77Hm2a3DztLupRJZu9nqHcaURLPDFAnp18kon"
+    }
+  ]
+}

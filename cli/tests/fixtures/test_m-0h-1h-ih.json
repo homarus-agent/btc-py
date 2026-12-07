@@ -1,0 +1,26 @@
+{
+  "mnemonic_phrase": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+  "passphrase": "",
+  "seed_hex": "5eb00bbddcf069084889a8ab9155568165f5c453ccb85e70811aaed6f6da5fc19a5ac40b389cd370d086206dec8aa6c43daea6690f20ad3d8d48b2d2ce9e38e4",
+  "address_type": "Bitcoin Core-style HD P2PKH (change, hardened index)",
+  "account_extended_public_key": "xpub6CoT3fYDoVgYbKfDEt9aje4eKRDH1L2Wnj7sJjVhpkA9yyBxGg2TjTSNZycxBdNNUFTEb3QR6uRd4kLGLk57jarAHLWTFzjxxms9ZEtNmdY",
+  "account_extended_private_key": "xprv9yp6eA1Ky88FNqak8rcaNW7umPNnbsJfRWCGWM66GQdB7Aroj8iDBf7tiiNiBeLuRVqcDAyaBqhj3PH11edyQuhoxHCwQbdc834mwjjjPBL",
+  "addresses": [
+    {
+      "index": 0,
+      "derivation_path": "m/0'/1'/0'",
+      "address": "12Pjoo4hpVFxHw4q5XATfvG3dTsnEV2zx7",
+      "public_key": "02acc421f7c02540b1e91727177d19b05ababda420b58d1a50e5c31ab63f554f02",
+      "private_key": "907098adc3687bf2628d293dafb4abf73d30f3b69e43f1e2ee66b52b6384a775",
+      "wif": "L24UyBhktn1orRZChzxx8JSA3iqVpzwViMK5iR8T5TBCoxyYm7t1"
+    },
+    {
+      "index": 1,
+      "derivation_path": "m/0'/1'/1'",
+      "address": "1C2J2rNFRpbGVLtmQ39LdMgvmYkB1o7Kdo",
+      "public_key": "0214035ed37f0a64b0c6fe856638f39b9fd03787042119bcbf554f513b9b2df3a1",
+      "private_key": "6442f889169b5519070de908542f445e5009fc20c36ea3dcb6f30b17fc5089bc",
+      "wif": "Kzac7ymTLM1YpyoQyLq1mdnicNyPi6i1FmRR8nthvfo1nipqemgu"
+    }
+  ]
+}

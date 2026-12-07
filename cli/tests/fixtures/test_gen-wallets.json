@@ -1,0 +1,59 @@
+{
+  "source": "mnemonic",
+  "passphrase": "",
+  "include_private_keys": true,
+  "wallets": [
+    {
+      "derivation": "m/84'/0'/0'",
+      "address_type": "P2WPKH",
+      "electrum_wallet_file": {
+        "wallet_type": "standard",
+        "seed_version": 18,
+        "use_encryption": false,
+        "seed_type": "segwit",
+        "keystore": {
+          "type": "bip32",
+          "derivation": "m/84'/0'/0'",
+          "root_fingerprint": "73c5da0a03d2d0803b731f04242bb40ced2f8bbc",
+          "xpub": "xpub6CatWdiZiodmUeTDp8LT5or8nmbKNcuyvz7WyksVFkKB4RHwCD3XyuvPEbvqAQY3rAPshWcMLoP2fMFMKHPJ4ZeZXYVUhLv1VMrjPC7PW6V",
+          "xprv": "xprv9ybY78BftS5UGANki6oSifuQEjkpyAC8ZmBvBNTshQnCBcxnefjHS7buPMkkqhcRzmoGZ5bokx7GuyDAiktd5HemohAU4wV1ZPMDRmLpBMm"
+        },
+        "addresses": {
+          "receiving": [
+            "bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu"
+          ],
+          "change": [
+            "bc1q8c6fshw2dlwun7ekn9qwf37cu2rn755upcp6el"
+          ]
+        }
+      },
+      "btcpay_account_key": {
+        "derivation": "m/84'/0'/0'",
+        "address_type": "P2WPKH",
+        "root_fingerprint": "73c5da0a03d2d0803b731f04242bb40ced2f8bbc",
+        "account_xpub": "xpub6CatWdiZiodmUeTDp8LT5or8nmbKNcuyvz7WyksVFkKB4RHwCD3XyuvPEbvqAQY3rAPshWcMLoP2fMFMKHPJ4ZeZXYVUhLv1VMrjPC7PW6V",
+        "addresses": [
+          {
+            "index": 0,
+            "chain": "receiving",
+            "derivation_path": "m/84'/0'/0'/0/0",
+            "address": "bc1qcr8te4kr609gcawutmrza0j4xv80jy8z306fyu"
+          },
+          {
+            "index": 0,
+            "chain": "change",
+            "derivation_path": "m/84'/0'/0'/1/0",
+            "address": "bc1q8c6fshw2dlwun7ekn9qwf37cu2rn755upcp6el"
+          }
+        ],
+        "account_xprv": "xprv9ybY78BftS5UGANki6oSifuQEjkpyAC8ZmBvBNTshQnCBcxnefjHS7buPMkkqhcRzmoGZ5bokx7GuyDAiktd5HemohAU4wV1ZPMDRmLpBMm"
+      }
+    },
+    {
+      "derivation": "m/84'/0'/0'",
+      "address_type": "P2WPKH",
+      "root_fingerprint": "73c5da0a03d2d0803b731f04242bb40ced2f8bbc",
+      "account_xpub": "xpub6CatWdiZiodmUeTDp8LT5or8nmbKNcuyvz7WyksVFkKB4RHwCD3XyuvPEbvqAQY3rAPshWcMLoP2fMFMKHPJ4ZeZXYVUhLv1VMrjPC7PW6V"
+    }
+  ]
+}
